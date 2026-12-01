@@ -1,123 +1,230 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="BootService Store: equipos de computación, componentes y accesorios para potenciar tus ideas." />
-  <title>Inicio | BootService Store</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>tailwind.config = { theme: { extend: { colors: { brand: { 400: '#38bdf8', 500: '#10b981', 600: '#0284c7', 950: '#07172f' } }, boxShadow: { glow: '0 20px 70px rgba(16,185,129,.18)' } } } }</script>
-  
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head>
-<body class="font-[Manrope] selection:bg-emerald-300 selection:text-zinc-950 bg-zinc-950 text-zinc-100 antialiased">
-<div class="bg-emerald-400 px-4 py-2 text-center text-xs font-extrabold tracking-wide text-zinc-950">BOOTService STORE &nbsp; / &nbsp; Tecnología, componentes y accesorios &nbsp; / &nbsp; La Paz, Bolivia</div>
-<header class="sticky top-0 z-50 border-b border-white/10 bg-zinc-950/90 backdrop-blur-xl">
-<nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navegación principal">
-      <a href="index.html" class="flex items-center gap-3 font-extrabold tracking-tight" aria-label="BootService Store, inicio"><span class="grid h-10 w-10 place-items-center rounded-xl bg-emerald-400 shadow-lg shadow-emerald-500/10 text-zinc-950"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9h10"/></svg></span><span>BootService <span class="text-emerald-400">Store</span></span></a>
-      <button id="menuButton" class="rounded-lg border border-white/20 p-2 md:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainMenu"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-<div id="mainMenu" class="hidden absolute left-0 right-0 top-full border-b border-white/10 bg-zinc-950 p-5 md:static md:flex md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0"><a href="index.html" aria-current="page" class="block py-2 font-semibold text-emerald-400">Inicio</a><a href="productos.html" class="block py-2 text-zinc-300 transition hover:text-emerald-400">Productos</a><a href="contacto.html" class="block py-2 text-zinc-300 transition hover:text-emerald-400">Contacto</a><a href="login.html" class="mt-3 inline-flex rounded-xl bg-emerald-400 shadow-lg shadow-emerald-500/10 px-5 py-2.5 font-bold text-zinc-950 transition hover:bg-emerald-300 md:mt-0">Ingresar</a>
-</div>
-</nav>
-</header>
-<main>
-<section class="relative overflow-hidden">
-<div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,rgba(16,185,129,.18),transparent_45%)]">
-</div>
-<div class="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 md:py-28 lg:grid-cols-2 lg:px-8">
-<div><span class="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-xs font-bold uppercase tracking-widest text-emerald-300">Tecnología para ir más lejos</span>
-<h1 class="mt-7 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-7xl">Potencia tu mundo<span class="text-emerald-400"> digital.</span>
-</h1>
-<p class="mt-6 max-w-xl text-lg leading-relaxed text-zinc-300">Computadoras, componentes y accesorios para trabajar, estudiar y jugar con toda la potencia que necesitas.</p>
-<div class="mt-9 flex flex-wrap gap-4"><a href="productos.html" class="rounded-xl bg-emerald-400 shadow-lg shadow-emerald-500/10 px-7 py-3.5 font-bold text-zinc-950 transition hover:bg-emerald-300">Explorar productos →</a><a href="contacto.html" class="rounded-xl border border-white/20 px-7 py-3.5 font-bold transition hover:border-emerald-400 hover:text-emerald-400">Hablar con un asesor</a>
-</div>
-<div class="mt-10 flex flex-wrap gap-6 text-sm text-zinc-400"><span>✓ Equipos y componentes</span><span>✓ Asesoramiento personalizado</span><span>✓ Atención en La Paz</span>
-</div>
-</div>
-<div class="relative">
-<div class="absolute -inset-6 rounded-full bg-emerald-500/10 blur-3xl">
-</div>
-<div class="relative overflow-hidden rounded-[2rem] border border-emerald-400/20 bg-zinc-900 p-2 shadow-2xl shadow-emerald-500/10"><img class="h-80 w-full rounded-2xl object-cover sm:h-[430px]" src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=1200&q=85" alt="Computadora de escritorio de alto rendimiento" />
-<div class="absolute bottom-8 left-8 rounded-2xl border border-white/15 bg-zinc-950/85 p-4 backdrop-blur">
-<p class="text-xs uppercase tracking-widest text-emerald-400">BootService Store</p>
-<p class="mt-1 font-bold">Potencia para cada proyecto</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="border-y border-white/10 bg-zinc-900/60">
-<div class="mx-auto grid max-w-7xl gap-6 px-5 py-9 text-center sm:grid-cols-3 lg:px-8">
-<div>
-<p class="font-bold">🖥️ Tecnología actual</p>
-<p class="mt-1 text-sm text-zinc-400">Equipos para cada necesidad</p>
-</div>
-<div>
-<p class="font-bold">🧩 Componentes</p>
-<p class="mt-1 text-sm text-zinc-400">Arma o mejora tu PC</p>
-</div>
-<div>
-<p class="font-bold">💬 Atención personalizada</p>
-<p class="mt-1 text-sm text-zinc-400">Te ayudamos a elegir</p>
-</div>
-</div>
-</section>
-<section class="mx-auto max-w-7xl px-5 py-20 lg:px-8" id="novedades">
-<div class="mb-10 flex flex-wrap items-end justify-between gap-4">
-<div>
-<p class="text-sm font-bold uppercase tracking-[.2em] text-emerald-400">Lo más reciente</p>
-<h2 class="mt-2 text-3xl font-extrabold sm:text-4xl">Novedades destacadas</h2>
-<p class="mt-3 text-zinc-400">Una selección de categorías para renovar tu configuración.</p>
-</div><a href="productos.html" class="font-bold text-emerald-400 hover:text-emerald-300">Ver catálogo completo →</a>
-</div>
-<div class="grid gap-6 md:grid-cols-3">
-<article class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-xl shadow-black/20"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=900&q=80" class="h-56 w-full object-cover transition duration-500 group-hover:scale-105" alt="Computadora de alto rendimiento" loading="lazy"/>
-<div class="p-6"><span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Computadoras</span>
-<h3 class="mt-2 text-xl font-bold">Equipos listos para rendir</h3>
-<p class="mt-2 text-sm leading-6 text-zinc-400">Opciones para oficina, estudio y entretenimiento.</p><a href="productos.html" class="mt-5 inline-flex rounded-xl border border-emerald-400/30 px-4 py-2 font-semibold text-emerald-400 hover:bg-emerald-400/10">Descubrir →</a>
-</div>
-</article>
-<article class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-xl shadow-black/20"><img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=900&q=80" class="h-56 w-full object-cover transition duration-500 group-hover:scale-105" alt="Componentes de computación" loading="lazy"/>
-<div class="p-6"><span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Componentes</span>
-<h3 class="mt-2 text-xl font-bold">Mejora tu configuración</h3>
-<p class="mt-2 text-sm leading-6 text-zinc-400">Memorias, almacenamiento y piezas esenciales.</p><a href="productos.html" class="mt-5 inline-flex rounded-xl border border-emerald-400/30 px-4 py-2 font-semibold text-emerald-400 hover:bg-emerald-400/10">Descubrir →</a>
-</div>
-</article>
-<article class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-xl shadow-black/20"><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80" class="h-56 w-full object-cover transition duration-500 group-hover:scale-105" alt="Mouse y accesorios para computadora" loading="lazy"/>
-<div class="p-6"><span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Periféricos</span>
-<h3 class="mt-2 text-xl font-bold">Detalles que hacen la diferencia</h3>
-<p class="mt-2 text-sm leading-6 text-zinc-400">Accesorios cómodos y funcionales para tu espacio.</p><a href="productos.html" class="mt-5 inline-flex rounded-xl border border-emerald-400/30 px-4 py-2 font-semibold text-emerald-400 hover:bg-emerald-400/10">Descubrir →</a>
-</div>
-</article>
-</div>
-</section>
-<section class="bg-emerald-500">
-<div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-5 py-12 text-zinc-950 lg:px-8">
-<div>
-<h2 class="text-2xl font-extrabold sm:text-3xl">¿Necesitas ayuda para elegir?</h2>
-<p class="mt-2 text-zinc-900">Cuéntanos qué equipo buscas y te orientamos.</p>
-</div><a href="contacto.html" class="rounded-xl bg-zinc-950 px-7 py-3.5 font-bold text-white hover:bg-slate-800">Contáctanos →</a>
-</div>
-</section>
-</main>
-<footer class="border-t border-white/10 bg-zinc-950">
-<div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 md:grid-cols-3 lg:px-8">
-<div>
-<p class="text-xl font-extrabold">BootService <span class="text-emerald-400">Store</span>
-</p>
-<p class="mt-3 max-w-sm text-sm leading-6 text-zinc-400">Tu tienda de tecnología, computadoras, componentes y accesorios.</p>
-</div>
-<div>
-<p class="font-bold">Enlaces</p>
-<div class="mt-4 flex flex-col gap-2 text-sm text-zinc-400"><a href="/" class="hover:text-emerald-400">Inicio</a><a href="productos.html" class="hover:text-emerald-400">Productos</a><a href="contacto.html" class="hover:text-emerald-400">Contacto</a><a href="login.html" class="hover:text-emerald-400">Ingresar</a>
-</div>
-</div>
-<div>
-<p class="font-bold">Visítanos</p>
-<p class="mt-4 text-sm text-zinc-400">La Paz, Bolivia</p><a href="contacto" class="mt-3 inline-block text-sm text-emerald-400">Ver datos de contacto →</a>
-</div>
-</div>
-<div class="border-t border-white/10 px-5 py-5 text-center text-xs text-zinc-500">© <span id="year"></span> BootService Store. Todos los derechos reservados.</div>
-</footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();const b=document.getElementById('menuButton'),m=document.getElementById('mainMenu');b.addEventListener('click',()=>{const open=m.classList.toggle('hidden')===false;b.setAttribute('aria-expanded',String(open));});</script>
-</body>
-</html>
+<%- include('partials/head', {
+  title: 'Inicio | BootService Store',
+  description: 'Computadoras, componentes y periféricos de última tecnología en Tarija, Bolivia.'
+}) %>
+<body class="bg-zinc-950 font-sans text-zinc-100 antialiased">
+  <%- include('partials/header', { active: 'inicio', showBanner: false }) %>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 bg-grid opacity-30 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]"></div>
+      <div class="pointer-events-none absolute -top-48 left-1/2 h-[560px] w-[820px] -translate-x-1/2 rounded-full bg-brand-500/20 blur-[150px]"></div>
+      <div class="pointer-events-none absolute -right-32 top-1/3 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]"></div>
+
+      <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 pt-14 lg:grid-cols-[1.05fr_.95fr] lg:px-8 lg:pb-28 lg:pt-24">
+        <div class="animate-fade-up">
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand-400/30 bg-brand-400/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[.2em] text-brand-300">
+            <span class="relative flex h-2 w-2">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"></span>
+              <span class="relative inline-flex h-2 w-2 rounded-full bg-brand-400"></span>
+            </span>
+            Nueva generación 2026
+          </span>
+
+          <h1 class="mt-7 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-7xl">
+            Tecnología que<br />
+            <span class="text-gradient">impulsa tus ideas.</span>
+          </h1>
+
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-zinc-300">
+            Computadoras, componentes y periféricos de alto rendimiento para trabajar, estudiar, crear y jugar sin límites.
+          </p>
+
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="/productos" class="group inline-flex items-center gap-2 rounded-xl bg-brand-400 px-7 py-3.5 font-bold text-zinc-950 shadow-lg shadow-brand-500/20 transition hover:-translate-y-0.5 hover:bg-brand-300">
+              Explorar productos
+              <span class="transition group-hover:translate-x-1">→</span>
+            </a>
+            <a href="/contacto" class="rounded-xl border border-white/20 px-7 py-3.5 font-bold transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-400">
+              Hablar con un asesor
+            </a>
+          </div>
+
+          <div class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm text-zinc-400">
+            <span class="inline-flex items-center gap-2"><span class="text-brand-400">✓</span> Asesoría personalizada</span>
+            <span class="inline-flex items-center gap-2"><span class="text-brand-400">✓</span> Garantía real</span>
+            <span class="inline-flex items-center gap-2"><span class="text-brand-400">✓</span> Atención en Tarija</span>
+          </div>
+        </div>
+
+        <div class="relative animate-fade-up [animation-delay:180ms]">
+          <div class="absolute -inset-8 rounded-full bg-brand-500/20 blur-3xl animate-pulse-soft"></div>
+
+          <div class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-zinc-900/70 p-2 shadow-glow">
+            <img
+              src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
+              alt="Setup de computación de última generación con iluminación RGB"
+              class="h-[420px] w-full rounded-[2rem] object-cover sm:h-[540px]"
+              fetchpriority="high" />
+            <div class="pointer-events-none absolute inset-2 rounded-[2rem] bg-gradient-to-t from-zinc-950/90 via-zinc-950/10 to-transparent"></div>
+
+            <div class="absolute right-6 top-6 rounded-full border border-white/15 bg-zinc-950/70 px-3 py-1.5 text-[11px] font-bold uppercase tracking-widest text-brand-300 backdrop-blur">
+              RTX · DDR5 · NVMe
+            </div>
+
+            <div class="absolute inset-x-6 bottom-6 flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-zinc-950/70 p-4 backdrop-blur-xl">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-[.2em] text-brand-400">Setup destacado</p>
+                <p class="mt-1 font-bold">Rendimiento sin concesiones</p>
+              </div>
+              <a href="/productos" class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-400 text-lg font-bold text-zinc-950 transition hover:bg-brand-300" aria-label="Ver productos">→</a>
+            </div>
+          </div>
+
+          <div class="absolute -right-3 top-1/2 hidden -translate-y-1/2 animate-float rounded-2xl border border-white/10 bg-zinc-900/90 px-4 py-3 shadow-card backdrop-blur-xl sm:block">
+            <p class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Velocidad</p>
+            <p class="mt-0.5 text-2xl font-extrabold text-brand-400">7.4 <span class="text-sm text-zinc-400">GHz</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div class="relative border-y border-white/10 bg-zinc-900/40">
+        <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-5 py-8 text-center sm:grid-cols-4 lg:px-8">
+          <div>
+            <p class="text-2xl font-extrabold text-brand-400">+15</p>
+            <p class="mt-1 text-xs uppercase tracking-widest text-zinc-400">Años de experiencia</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold text-brand-400">+2.500</p>
+            <p class="mt-1 text-xs uppercase tracking-widest text-zinc-400">Clientes felices</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold text-brand-400">100%</p>
+            <p class="mt-1 text-xs uppercase tracking-widest text-zinc-400">Garantía real</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold text-brand-400">24/7</p>
+            <p class="mt-1 text-xs uppercase tracking-widest text-zinc-400">Soporte en línea</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section class="mx-auto max-w-7xl px-5 py-20 lg:px-8" aria-labelledby="categorias">
+      <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Explora por categoría</p>
+          <h2 id="categorias" class="mt-2 text-3xl font-extrabold sm:text-4xl">Todo lo que necesitas, en un solo lugar</h2>
+        </div>
+        <a href="/productos" class="group inline-flex items-center gap-2 font-bold text-brand-400 transition hover:text-brand-300">
+          Ver catálogo completo <span class="transition group-hover:translate-x-1">→</span>
+        </a>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <a href="/productos" class="group relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
+          <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=900&q=80" alt="Computadora de alto rendimiento" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/75 to-zinc-950/5"></div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <span class="inline-block rounded-full bg-zinc-950/70 px-3 py-1 text-[10px] font-bold uppercase tracking-[.2em] text-brand-300 backdrop-blur">Computadoras</span>
+            <h3 class="mt-1 text-xl font-extrabold">Equipos listos para rendir</h3>
+            <p class="mt-1 text-sm text-zinc-300">Oficina, estudio, edición y gaming.</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-400">Descubrir <span class="transition group-hover:translate-x-1">→</span></span>
+          </div>
+        </a>
+
+        <a href="/productos" class="group relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
+          <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=80" alt="Componentes internos de computadora con iluminación RGB" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/75 to-zinc-950/5"></div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <span class="inline-block rounded-full bg-zinc-950/70 px-3 py-1 text-[10px] font-bold uppercase tracking-[.2em] text-brand-300 backdrop-blur">Componentes</span>
+            <h3 class="mt-1 text-xl font-extrabold">Mejora tu configuración</h3>
+            <p class="mt-1 text-sm text-zinc-300">GPU, RAM, SSD y refrigeración.</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-400">Descubrir <span class="transition group-hover:translate-x-1">→</span></span>
+          </div>
+        </a>
+
+        <a href="/productos" class="group relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
+          <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=900&q=80" alt="Teclado mecánico con teclas de colores" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/75 to-zinc-950/5"></div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <span class="inline-block rounded-full bg-zinc-950/70 px-3 py-1 text-[10px] font-bold uppercase tracking-[.2em] text-brand-300 backdrop-blur">Periféricos</span>
+            <h3 class="mt-1 text-xl font-extrabold">Detalles que se sienten</h3>
+            <p class="mt-1 text-sm text-zinc-300">Teclados, mouse y audio envolvente.</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-brand-400">Descubrir <span class="transition group-hover:translate-x-1">→</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- DESTACADOS -->
+    <section class="border-t border-white/10 bg-zinc-900/30" aria-labelledby="destacados">
+      <div class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+        <div class="mb-10 max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Selección del mes</p>
+          <h2 id="destacados" class="mt-2 text-3xl font-extrabold sm:text-4xl">Productos destacados</h2>
+          <p class="mt-3 text-zinc-400">Los favoritos de nuestros clientes, con la mejor relación precio-rendimiento.</p>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
+            <div class="relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80" alt="Laptop ultradelgada" class="h-52 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-brand-400 px-3 py-1 text-[11px] font-bold text-zinc-950">Más vendido</span>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-[10px] font-bold uppercase tracking-[.2em] text-brand-400">Computadoras</span>
+              <h3 class="mt-1.5 text-xl font-extrabold">Laptop UltraBook Pro</h3>
+              <p class="mt-2 flex-1 text-sm leading-6 text-zinc-400">Ligera, silenciosa y potente para todo tu día.</p>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <p class="text-2xl font-extrabold text-brand-400">Bs 4.899</p>
+                <a href="/productos" class="rounded-xl border border-brand-400/30 px-4 py-2 text-sm font-bold text-brand-400 transition hover:bg-brand-400/10">Ver más</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
+            <div class="relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=900&q=80" alt="Monitor de alta definición" class="h-52 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-zinc-950/80 px-3 py-1 text-[11px] font-bold text-brand-300 backdrop-blur">Novedad</span>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-[10px] font-bold uppercase tracking-[.2em] text-brand-400">Periféricos</span>
+              <h3 class="mt-1.5 text-xl font-extrabold">Monitor 4K UltraWide</h3>
+              <p class="mt-2 flex-1 text-sm leading-6 text-zinc-400">Colores reales y nitidez para crear sin distracciones.</p>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <p class="text-2xl font-extrabold text-brand-400">Bs 1.899</p>
+                <a href="/productos" class="rounded-xl border border-brand-400/30 px-4 py-2 text-sm font-bold text-brand-400 transition hover:bg-brand-400/10">Ver más</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50 sm:col-span-2 lg:col-span-1">
+            <div class="relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=900&q=80" alt="Tarjeta gráfica de alto rendimiento" class="h-52 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-brand-400 px-3 py-1 text-[11px] font-bold text-zinc-950">Gaming</span>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-[10px] font-bold uppercase tracking-[.2em] text-brand-400">Componentes</span>
+              <h3 class="mt-1.5 text-xl font-extrabold">Tarjeta gráfica RTX</h3>
+              <p class="mt-2 flex-1 text-sm leading-6 text-zinc-400">Ray tracing y máxima tasa de fotogramas.</p>
+              <div class="mt-5 flex items-center justify-between gap-4">
+                <p class="text-2xl font-extrabold text-brand-400">Bs 5.499</p>
+                <a href="/productos" class="rounded-xl border border-brand-400/30 px-4 py-2 text-sm font-bold text-brand-400 transition hover:bg-brand-400/10">Ver más</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-brand-500 to-emerald-600">
+      <div class="pointer-events-none absolute inset-0 bg-grid opacity-20"></div>
+      <div class="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-5 py-14 lg:px-8">
+        <div class="max-w-2xl">
+          <h2 class="text-2xl font-extrabold text-zinc-950 sm:text-3xl">¿No sabes qué equipo elegir?</h2>
+          <p class="mt-2 text-zinc-900">Cuéntanos qué necesitas y armamos la configuración perfecta para ti.</p>
+        </div>
+        <a href="/contacto" class="group inline-flex items-center gap-2 rounded-xl bg-zinc-950 px-7 py-3.5 font-bold text-white transition hover:-translate-y-0.5 hover:bg-zinc-800">
+          Solicitar asesoría
+          <span class="transition group-hover:translate-x-1">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
