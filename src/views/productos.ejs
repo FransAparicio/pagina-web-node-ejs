@@ -79,18 +79,8 @@
   </main>
 
   <script>
-    const catalog = [
-      { name: 'Laptop UltraBook Pro', category: 'Computadoras', price: 4899, description: 'Ligera, silenciosa y potente para trabajar todo el día.', image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80', badge: 'Más vendido' },
-      { name: 'PC Gamer RTX', category: 'Computadoras', price: 12499, description: 'Máximo rendimiento en juegos, edición y streaming.', image: 'https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=900&q=80', badge: 'Nuevo' },
-      { name: 'Monitor 4K UltraWide', category: 'Periféricos', price: 1899, description: 'Colores reales y nitidez para crear sin distracciones.', image: 'https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=900&q=80', badge: 'Novedad' },
-      { name: 'Tarjeta gráfica RTX', category: 'Componentes', price: 5499, description: 'Ray tracing y máxima tasa de fotogramas.', image: 'https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=900&q=80', badge: 'Popular' },
-      { name: 'Memoria RAM DDR5', category: 'Componentes', price: 679, description: 'Velocidad y fluidez para multitarea exigente.', image: 'https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=900&q=80', badge: '' },
-      { name: 'Disco de almacenamiento 1TB', category: 'Componentes', price: 899, description: 'Espacio extra y seguro para tus archivos y proyectos.', image: 'https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=900&q=80', badge: '' },
-      { name: 'Teclado mecánico RGB', category: 'Periféricos', price: 449, description: 'Precisión y comodidad para trabajar o jugar.', image: 'https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=900&q=80', badge: '' },
-      { name: 'Mouse inalámbrico', category: 'Periféricos', price: 249, description: 'Sensor de alta precisión y batería de larga duración.', image: 'https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80', badge: '' },
-      { name: 'Audífonos gamer', category: 'Periféricos', price: 399, description: 'Audio envolvente y micrófono con cancelación de ruido.', image: 'https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=900&q=80', badge: '' },
-      { name: 'Motherboard ATX', category: 'Componentes', price: 1299, description: 'Base sólida para armar o renovar tu PC.', image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80', badge: '' }
-    ];
+    // Catálogo enviado desde producto.controller.js (src/data/productos.js)
+    const catalog = <%- JSON.stringify(productos).replace(/</g, '\\u003c') %>;
 
     const container = document.getElementById('products');
     const search = document.getElementById('search');
@@ -118,20 +108,26 @@
 
       container.innerHTML = filtered.map((product) => `
         <article class="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-card card-glow transition duration-300 hover:-translate-y-1.5 hover:border-brand-400/50">
-          <div class="relative overflow-hidden">
+          <a href="/productos/${product.id}" class="relative block overflow-hidden" aria-label="Ver detalles de ${product.name}">
             <img src="${product.image}" alt="${product.name}" loading="lazy"
                  class="h-52 w-full object-cover transition duration-500 group-hover:scale-105" />
             ${product.badge ? `<span class="absolute left-4 top-4 rounded-full bg-brand-400 px-3 py-1 text-[11px] font-bold text-zinc-950">${product.badge}</span>` : ''}
             <span class="absolute right-4 top-4 rounded-full border border-white/10 bg-zinc-950/70 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-zinc-300 backdrop-blur">${product.category}</span>
-          </div>
+          </a>
           <div class="flex flex-1 flex-col p-6">
-            <h2 class="text-xl font-extrabold">${product.name}</h2>
+            <h2 class="text-xl font-extrabold">
+              <a href="/productos/${product.id}" class="transition hover:text-brand-400">${product.name}</a>
+            </h2>
             <p class="mt-2 flex-1 text-sm leading-6 text-zinc-400">${product.description}</p>
             <p class="mt-5 text-2xl font-extrabold text-brand-400">Bs ${product.price.toLocaleString('es-BO')}</p>
             <p class="mt-1 text-xs text-zinc-500">o 3 cuotas sin interés</p>
-            <a href="/contacto?producto=${encodeURIComponent(product.name)}"
+            <a href="/productos/${product.id}"
                class="mt-5 block rounded-xl bg-brand-400 px-4 py-3 text-center font-bold text-zinc-950 transition hover:bg-brand-300">
-              Consultar producto →
+              Ver detalles →
+            </a>
+            <a href="/contacto?producto=${encodeURIComponent(product.name)}"
+               class="mt-2 block rounded-xl border border-brand-400/30 px-4 py-2.5 text-center text-sm font-bold text-brand-400 transition hover:bg-brand-400/10">
+              Consultar disponibilidad
             </a>
           </div>
         </article>

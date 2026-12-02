@@ -21,6 +21,16 @@ app.get("/", function(req, res){
 // habilitamos todas la rutas del archivo routes/index.js
 app.use("/", Route);
 
+// Página 404 para rutas que no existen
+app.use(function(req, res){
+    return res.status(404).render("404", {
+        title: "Página no encontrada | BootService Store",
+        description: "La página que buscas no existe.",
+        mensaje: "La página que buscas no existe o fue movida.",
+        url: req.originalUrl
+    });
+});
+
 // Levantamos servidor
 app.listen(PORT, function(){
     console.log("Servidor corriendo en el puerto " + PORT);

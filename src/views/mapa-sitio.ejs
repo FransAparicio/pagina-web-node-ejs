@@ -1,0 +1,213 @@
+<%- include('partials/head', {
+  title: title,
+  description: description
+}) %>
+<%
+  const totalFunciones = controladores.reduce(function (acc, c) { return acc + c.functions.length; }, 0);
+  const totalEnlaces = gruposDeEnlaces.reduce(function (acc, g) { return acc + g.links.length; }, 0);
+%>
+<body class="bg-zinc-950 font-sans text-zinc-100 antialiased">
+  <%- include('partials/header', { active: '' }) %>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative overflow-hidden border-b border-white/10">
+      <div class="pointer-events-none absolute inset-0 bg-grid opacity-20 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]"></div>
+      <div class="pointer-events-none absolute -top-40 left-1/2 h-[420px] w-[680px] -translate-x-1/2 rounded-full bg-brand-500/15 blur-[140px]"></div>
+
+      <div class="relative mx-auto max-w-7xl px-5 py-14 lg:px-8 lg:py-20">
+        <nav class="text-xs font-semibold text-zinc-400" aria-label="Migas de pan">
+          <a href="/" class="transition hover:text-brand-400">Inicio</a>
+          <span class="mx-2 text-zinc-600">/</span>
+          <span class="text-brand-400">Mapa del sitio</span>
+        </nav>
+
+        <span class="mt-6 inline-flex items-center gap-2 rounded-full border border-brand-400/30 bg-brand-400/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[.2em] text-brand-300">
+          Documentación del proyecto
+        </span>
+        <h1 class="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">Mapa del sitio</h1>
+        <p class="mt-4 max-w-2xl text-zinc-300">Todos los enlaces, rutas, controladores y vistas de BootService Store en un solo lugar. Haz clic en cualquier enlace para navegar.</p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4 sm:max-w-2xl sm:grid-cols-4">
+          <div class="rounded-2xl border border-white/10 bg-zinc-900/60 px-4 py-4 backdrop-blur">
+            <p class="text-2xl font-extrabold text-brand-400"><%= rutas.length %></p>
+            <p class="mt-1 text-[10px] font-bold uppercase tracking-widest text-zinc-400">Rutas</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-zinc-900/60 px-4 py-4 backdrop-blur">
+            <p class="text-2xl font-extrabold text-brand-400"><%= controladores.length %></p>
+            <p class="mt-1 text-[10px] font-bold uppercase tracking-widest text-zinc-400">Controladores</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-zinc-900/60 px-4 py-4 backdrop-blur">
+            <p class="text-2xl font-extrabold text-brand-400"><%= totalFunciones %></p>
+            <p class="mt-1 text-[10px] font-bold uppercase tracking-widest text-zinc-400">Funciones</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-zinc-900/60 px-4 py-4 backdrop-blur">
+            <p class="text-2xl font-extrabold text-brand-400"><%= productos.length %></p>
+            <p class="mt-1 text-[10px] font-bold uppercase tracking-widest text-zinc-400">Productos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-7xl space-y-16 px-5 py-14 lg:px-8">
+      <!-- ENLACES -->
+      <section aria-labelledby="enlaces">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Navegación</p>
+            <h2 id="enlaces" class="mt-2 text-2xl font-extrabold sm:text-3xl">Enlaces del sitio</h2>
+          </div>
+          <p class="text-sm text-zinc-500"><%= totalEnlaces %> enlaces agrupados</p>
+        </div>
+
+        <div class="grid gap-5 lg:grid-cols-3">
+          <% gruposDeEnlaces.forEach(function (grupo) { %>
+            <div class="rounded-3xl border border-white/10 bg-zinc-900/60 p-6 shadow-card backdrop-blur">
+              <h3 class="text-sm font-bold uppercase tracking-[.18em] text-zinc-200"><%= grupo.title %></h3>
+              <ul class="mt-4 space-y-1">
+                <% grupo.links.forEach(function (link) { %>
+                  <li>
+                    <a href="<%= link.href %>"
+                       <%= link.href.indexOf('http') === 0 ? 'target="_blank" rel="noopener noreferrer"' : '' %>
+                       class="group flex items-start justify-between gap-3 rounded-xl px-3 py-2.5 transition hover:bg-white/5">
+                      <span class="min-w-0">
+                        <span class="block truncate text-sm font-semibold text-zinc-200 transition group-hover:text-brand-400"><%= link.label %></span>
+                        <span class="block truncate text-xs text-zinc-500"><%= link.description %></span>
+                      </span>
+                      <span class="mt-0.5 shrink-0 text-zinc-600 transition group-hover:text-brand-400" aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                <% }); %>
+              </ul>
+            </div>
+          <% }); %>
+        </div>
+      </section>
+
+      <!-- RUTAS -->
+      <section aria-labelledby="rutas">
+        <div class="mb-6">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Backend</p>
+          <h2 id="rutas" class="mt-2 text-2xl font-extrabold sm:text-3xl">Rutas y controladores</h2>
+          <p class="mt-2 text-sm text-zinc-400">Definidas en <code class="rounded bg-zinc-900 px-1.5 py-0.5 font-mono text-xs text-brand-300">src/routes/index.js</code> y montadas con <code class="rounded bg-zinc-900 px-1.5 py-0.5 font-mono text-xs text-brand-300">app.use("/", Route)</code>.</p>
+        </div>
+
+        <div class="overflow-x-auto rounded-3xl border border-white/10 bg-zinc-900/60 shadow-card backdrop-blur">
+          <table class="w-full min-w-[720px] text-left text-sm">
+            <thead class="border-b border-white/10 text-[10px] uppercase tracking-[.18em] text-zinc-500">
+              <tr>
+                <th class="px-5 py-4 font-bold">Método</th>
+                <th class="px-5 py-4 font-bold">Ruta</th>
+                <th class="px-5 py-4 font-bold">Controlador</th>
+                <th class="px-5 py-4 font-bold">Vista</th>
+                <th class="px-5 py-4 font-bold">Descripción</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/5">
+              <% rutas.forEach(function (ruta) { %>
+                <tr class="transition hover:bg-white/5">
+                  <td class="px-5 py-4">
+                    <span class="rounded-md border border-brand-400/30 bg-brand-400/10 px-2 py-1 font-mono text-[11px] font-bold text-brand-300"><%= ruta.method %></span>
+                  </td>
+                  <td class="px-5 py-4 font-mono text-xs font-semibold text-zinc-100">
+                    <% if (ruta.path.indexOf(':') === -1) { %>
+                      <a href="<%= ruta.path %>" class="transition hover:text-brand-400"><%= ruta.path %></a>
+                    <% } else { %>
+                      <%= ruta.path %>
+                    <% } %>
+                  </td>
+                  <td class="px-5 py-4 font-mono text-xs text-zinc-400"><%= ruta.controller %></td>
+                  <td class="px-5 py-4 font-mono text-xs text-zinc-400"><%= ruta.view %></td>
+                  <td class="px-5 py-4 text-zinc-300"><%= ruta.description %></td>
+                </tr>
+              <% }); %>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- CONTROLADORES -->
+      <section aria-labelledby="controladores">
+        <div class="mb-6">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Lógica</p>
+          <h2 id="controladores" class="mt-2 text-2xl font-extrabold sm:text-3xl">Controladores</h2>
+        </div>
+
+        <div class="grid gap-5 lg:grid-cols-3">
+          <% controladores.forEach(function (controlador) { %>
+            <div class="rounded-3xl border border-white/10 bg-zinc-900/60 p-6 shadow-card backdrop-blur">
+              <p class="font-mono text-xs font-semibold text-brand-300"><%= controlador.file %></p>
+              <ul class="mt-4 space-y-4">
+                <% controlador.functions.forEach(function (fn) { %>
+                  <li class="rounded-2xl border border-white/5 bg-zinc-950/50 p-4">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="font-mono text-sm font-bold text-zinc-100"><%= fn.name %>()</span>
+                      <span class="rounded-md bg-white/5 px-2 py-0.5 font-mono text-[10px] text-zinc-400"><%= fn.ruta %></span>
+                    </div>
+                    <p class="mt-2 text-xs leading-5 text-zinc-400"><%= fn.description %></p>
+                  </li>
+                <% }); %>
+              </ul>
+            </div>
+          <% }); %>
+        </div>
+      </section>
+
+      <!-- DATOS -->
+      <section aria-labelledby="datos">
+        <div class="mb-6">
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Contenido</p>
+          <h2 id="datos" class="mt-2 text-2xl font-extrabold sm:text-3xl">Fuente de datos</h2>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-2">
+          <% datos.forEach(function (dato) { %>
+            <div class="rounded-3xl border border-white/10 bg-zinc-900/60 p-6 shadow-card backdrop-blur">
+              <p class="font-mono text-sm font-semibold text-brand-300"><%= dato.file %></p>
+              <p class="mt-2 text-sm text-zinc-400"><%= dato.description %></p>
+            </div>
+          <% }); %>
+          <div class="rounded-3xl border border-white/10 bg-zinc-900/60 p-6 shadow-card backdrop-blur">
+            <p class="text-sm font-bold text-zinc-200">Flujo de una petición</p>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">
+              <span class="font-mono text-xs text-brand-300">GET /productos/:id</span> →
+              <span class="font-mono text-xs text-zinc-300">producto.controller.js</span> →
+              <span class="font-mono text-xs text-zinc-300">data/productos.js</span> →
+              <span class="font-mono text-xs text-zinc-300">views/producto-detalle.ejs</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTOS -->
+      <section aria-labelledby="productos">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-brand-400">Catálogo</p>
+            <h2 id="productos" class="mt-2 text-2xl font-extrabold sm:text-3xl">Enlaces a cada producto</h2>
+          </div>
+          <a href="/productos" class="group inline-flex items-center gap-2 text-sm font-bold text-brand-400 transition hover:text-brand-300">
+            Ver catálogo <span class="transition group-hover:translate-x-1">→</span>
+          </a>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <% productos.forEach(function (producto) { %>
+            <a href="/productos/<%= producto.id %>"
+               class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-zinc-900/60 p-3 transition hover:-translate-y-0.5 hover:border-brand-400/50 hover:bg-zinc-900">
+              <img src="<%= producto.image %>" alt="" aria-hidden="true" loading="lazy"
+                   class="h-16 w-16 shrink-0 rounded-xl object-cover" />
+              <span class="min-w-0 flex-1">
+                <span class="block truncate text-sm font-bold text-zinc-100 transition group-hover:text-brand-400"><%= producto.name %></span>
+                <span class="mt-0.5 block text-[10px] font-bold uppercase tracking-widest text-zinc-500"><%= producto.category %></span>
+                <span class="mt-1 block font-mono text-xs text-brand-300">Bs <%= producto.price.toLocaleString('es-BO') %></span>
+              </span>
+              <span class="shrink-0 text-zinc-600 transition group-hover:text-brand-400" aria-hidden="true">→</span>
+            </a>
+          <% }); %>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>

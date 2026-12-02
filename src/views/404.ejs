@@ -1,0 +1,31 @@
+<%- include('partials/head', {
+  title: title,
+  description: description
+}) %>
+<body class="min-h-screen bg-zinc-950 font-sans text-zinc-100 antialiased">
+  <%- include('partials/header', { active: '' }) %>
+
+  <main class="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-5 py-20 text-center lg:px-8">
+    <div class="pointer-events-none relative">
+      <p class="text-[7rem] font-extrabold leading-none text-brand-400/20 sm:text-[10rem]">404</p>
+      <p class="absolute inset-0 grid place-items-center text-6xl">🔌</p>
+    </div>
+
+    <p class="mt-6 text-xs font-bold uppercase tracking-[.2em] text-brand-400">Error 404</p>
+    <h1 class="mt-3 text-3xl font-extrabold sm:text-4xl"><%= mensaje %></h1>
+    <p class="mt-4 max-w-md text-zinc-400">Revisa la dirección o vuelve al catálogo para seguir explorando nuestros equipos y componentes.</p>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/productos" class="rounded-xl bg-brand-400 px-6 py-3 font-bold text-zinc-950 shadow-lg shadow-brand-500/20 transition hover:-translate-y-0.5 hover:bg-brand-300">
+        Ir al catálogo
+      </a>
+      <a href="/" class="rounded-xl border border-white/20 px-6 py-3 font-bold text-zinc-200 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-400">
+        Volver al inicio
+      </a>
+    </div>
+
+    <p class="mt-8 font-mono text-xs text-zinc-600">Solicitado: <%= url %></p>
+    <a href="/mapa-del-sitio" class="mt-4 text-sm font-semibold text-brand-400 transition hover:text-brand-300">Ver mapa del sitio →</a>
+  </main>
+
+  <%- include('partials/footer') %>
